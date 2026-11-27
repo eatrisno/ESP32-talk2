@@ -1,0 +1,22 @@
+stats reset
+stats reset
+wt> # burst rx 5 pkt/s, lost 0 (0.0%), rssi -3
+# burst rx 127 pkt/s, lost 0 (0.0%), rssi -5
+# burst rx 127 pkt/s, lost 0 (0.0%), rssi -3
+# burst rx 126 pkt/s, lost 0 (0.0%), rssi -4
+# burst rx 127 pkt/s, lost 0 (0.0%), rssi -4
+# burst rx 127 pkt/s, lost 0 (0.0%), rssi -5
+# burst rx 126 pkt/s, lost 0 (0.0%), rssi -5
+# burst rx 126 pkt/s, lost 0 (0.0%), rssi -6
+# burst rx 127 pkt/s, lost 0 (0.0%), rssi -5
+# burst rx 127 pkt/s, lost 0 (0.0%), rssi -3
+# burst rx 122 pkt/s, lost 0 (0.0%), rssi -4
+stats
+radio tx ok 0 fail 0 timeout 0 err 0
+radio rx total 1267 bad_len 0 queue_drop 0
+rssi last -4 avg -4 min -6 max -3, noise floor -97, last rate 0x19 sig_mode 0
+rx ok 1267 short 0 magic 0 version 0 len 0 type 0 payload 0 codec 0 own 0 other_group 0
+rx by type: voice 0 end 0 ping 0 pong 0 burst 1267
+# rangetest stopped: session 175 sent 0 pongs 0 round-trip loss 0.0%
+# responder: answered 0 pings (current session 0, last rssi 0)
+wt> 

@@ -1,0 +1,31 @@
+stats reset
+stats reset
+wt> proto bgn
+I (2592) wifi:ifx:0, phymode(new:3, sta nvs: 4 ap nvs: 3)
+I (2593) wifi:enable tsf
+W (2593) radio: protocol bitmap -> 0x07: ESP_OK
+protocol 0x07: ESP_OK
+wt> stats
+radio tx ok 0 fail 0 timeout 0 err 0
+radio rx total 0 bad_len 0 queue_drop 0
+rssi last 0 avg 0 min 0 max 0, noise floor 0, last rate 0x00 sig_mode 0
+rx ok 0 short 0 magic 0 version 0 len 0 type 0 payload 0 codec 0 own 0 other_group 0
+rx by type: voice 0 end 0 ping 0 pong 0 burst 0
+# rangetest stopped: session 251 sent 0 pongs 0 round-trip loss 0.0%
+# responder: answered 0 pings (current session 0, last rssi 0)
+wt> stats reset
+stats reset
+wt> proto lr
+I (19188) wifi:ifx:0, phymode(new:4, sta nvs: 3 ap nvs: 3)
+I (19189) wifi:enable tsf
+W (19190) radio: protocol bitmap -> 0x08: ESP_OK
+protocol 0x08: ESP_OK
+wt> stats
+radio tx ok 76 fail 0 timeout 0 err 0
+radio rx total 76 bad_len 0 queue_drop 0
+rssi last -4 avg -4 min -5 max -3, noise floor -98, last rate 0x19 sig_mode 0
+rx ok 76 short 0 magic 0 version 0 len 0 type 0 payload 0 codec 0 own 0 other_group 0
+rx by type: voice 0 end 0 ping 76 pong 0 burst 0
+# rangetest stopped: session 251 sent 0 pongs 0 round-trip loss 0.0%
+# responder: answered 76 pings (current session 76, last rssi -4)
+wt> 
